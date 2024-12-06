@@ -4,3 +4,8 @@ For our purposes, we use the command line to *remote*, or connect from afar, to 
 # What is a compute cluster?
 There's lots of information on what a compute cluster is, and I suggest you do some reading. For the sake of this, a compute cluster is a bunch of connected computers that have a ton of power and allow us to do high-scale analyses much faster than our personal computers would allow. At Purdue, and in our lab, we use the [Negishi cluster](https://www.rcac.purdue.edu/compute/negishi). Honestly, you should read through all of that documentation before you log in. But I'll give you a little crash course of the things you need to know.
 ## What are the basic components of a compute cluster?
+Pass
+# Important default files to know about on Negishi
+** ~/.bash_history
+Pass
+** ~/.bash_profile
