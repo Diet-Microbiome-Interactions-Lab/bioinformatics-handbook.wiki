@@ -6,6 +6,6 @@ There's lots of information on what a compute cluster is, and I suggest you do s
 ## What are the basic components of a compute cluster?
 Pass
 # Important default files to know about on Negishi
-** ~/.bash_history
+## ~/.bash_history
 Pass
-** ~/.bash_profile
+## ~/.bash_profile
