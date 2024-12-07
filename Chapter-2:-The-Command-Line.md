@@ -25,3 +25,15 @@ A file that stores the history of commands a user has executed in the Bash shell
 
 # Logging in to Negishi
 You should login to Negishi using SSH, which is a program that stands for Secure SHell. SSH is a program that is default on the terminal in macs. `$ ssh <USERNAME>@negishi.rcac.purdue.edu`
+
+# Calling my first program on a compute cluster
+Pass
+
+# Working on Negishi
+Pass
+## Basics of an environment
+Pass
+## Virtual Environments: Conda
+Pass
+## Virtual Environments: PIP
+Pass
