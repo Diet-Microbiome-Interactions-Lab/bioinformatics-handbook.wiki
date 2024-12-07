@@ -22,3 +22,6 @@ There are 3 main places that you will navigate on Negishi, each with their own u
 A configuration file for the Bash shell that is executed whenever a user logs in to a shell session. Used to set up the user's environment, such as defining environment variables, setting the PATH, and running startup scripts. This is located in the user's home directory (~).
 ## ~/.bash_profile
 A file that stores the history of commands a user has executed in the Bash shell. Located in the user's home directory (~) as a plain text file. Helps users recall and reuse previous commands by using history navigation features (e.g., history command or arrow keys). The number of stored commands is controlled by the HISTSIZE and HISTFILESIZE environment variables.
+
+# Logging in to Negishi
+You should login to Negishi using SSH, which is a program that stands for Secure SHell. SSH is a program that is default on the terminal in macs. `$ ssh <USERNAME>@negishi.rcac.purdue.edu`
