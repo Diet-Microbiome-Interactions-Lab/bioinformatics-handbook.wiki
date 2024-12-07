@@ -1,6 +1,7 @@
 # What even is a command line?
 Back in the day, people didn't have fancy monitors to interface, or talk to, the computers. Instead, they first used punch cards, and the code was not changeable after you fed those into the system. Later on came the command line, which is a way to talk to the computer via letters, words, and strings of words. See [one perspective of the history of the command line](https://www.freecodecamp.org/news/the-command-line-1fdbc692b3bf/) if you want to know more.
 For our purposes, we use the command line to *remote*, or connect from afar, to a different computer. In our lab, we often connect to the Negishi cluster, which is where we do complex bioinformatics work.
+
 # What is a compute cluster?
 There's lots of information on what a compute cluster is, and I suggest you do some reading. For the sake of this, a compute cluster is a bunch of connected computers that have a ton of power and allow us to do high-scale analyses much faster than our personal computers would allow. At Purdue, and in our lab, we use the [Negishi cluster](https://www.rcac.purdue.edu/compute/negishi). Honestly, you should read through all of that documentation before you log in. But I'll give you a little crash course of the things you need to know.
 ## What are the basic components of a compute cluster?
@@ -9,7 +10,10 @@ Given a compute cluster is just a series of connected computers with shared reso
 
 # Main locations on Negishi
 There are 3 main places that you will navigate on Negishi, each with their own use.
-1. /home/<username>
+1. **/home/<USERNAME>/**: This location has 25Gb of memory and you **should not** do any work here. This is for configuration files, environments, and other personal files you might want stored. This location is **only accessible to you**.
+2. **/scratch/negishi/<USERNAME>/**: This is what we call *scratch* space, which allows up to 200TB of data. But, **the data gets deleted every 60 days!!!**. This is not meant to be a place where data is stored long term. This space is where you should spend most of your time working. The workflow goes like this, you do your analyses and troubleshooting and what not in scratch, and once you hit a checkpoint, or have data you want saved, you then copy it over to the depot (see number 3 below). Files are deleted after 60 days of their modification date. Thus, if you had a file saved for 30 days and then altered it, it would take 60 days from the alteration date for the file to be deleted. Like the home folder, this is only accessible to you.
+3. **/depot/lindems/data/**: This is the shared data depot for all the data in the Lindemann lab. Everyone in the Lindemann lab has access to these files. There is 5TB of data available for storage, and it lives (theoretically) forever. Any sequencing data, any analyses, any work that needs to be stored, that comes here. You generally do not do your work on the depot (that is for the scratch space), you copy over your results and evidence of work to the depot.
+4. **Fortress**: This is for long-term storage that works on a tape drive. Once the depot gets full, we can move stuff onto the HSI/Fortress long-term tape drive. Most people do not need to worry about this, as Dane, or another data manager facilitates moving data to long-term storage. But, [here's my information on Fortress](https://www.rcac.purdue.edu/storage/fortress) if you want to learn more!
 
 # Important default files to know about on Negishi
 ## ~/.bash_history
