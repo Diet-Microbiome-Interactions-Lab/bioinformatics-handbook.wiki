@@ -7,7 +7,12 @@ There's lots of information on what a compute cluster is, and I suggest you do s
 Given a compute cluster is just a series of connected computers with shared resources, it makes sense that the components, or parts, of a compute cluster are essentially the same as in any computer. There are 3 main parts that you need to be aware of as a computational biologist:
 1. **Threads**. Threads are the smallest unit of processing that a CPU can handle. They represent a sequence of instructions that can be executed independently. **Multithreading**: Modern CPUs can execute multiple threads simultaneously, enabling parallel processing within a single node. **Relation to Cores**: Each CPU core can handle one or more threads, depending on whether it supports hyper-threading or similar technologies. So specifying a amount of threads a program uses is one of the most important parameters you'll need to change.
 
+# Main locations on Negishi
+There are 3 main places that you will navigate on Negishi, each with their own use.
+1. /home/<username>
+
 # Important default files to know about on Negishi
 ## ~/.bash_history
-Pass
+A configuration file for the Bash shell that is executed whenever a user logs in to a shell session. Used to set up the user's environment, such as defining environment variables, setting the PATH, and running startup scripts. This is located in the user's home directory (~).
 ## ~/.bash_profile
+A file that stores the history of commands a user has executed in the Bash shell. Located in the user's home directory (~) as a plain text file. Helps users recall and reuse previous commands by using history navigation features (e.g., history command or arrow keys). The number of stored commands is controlled by the HISTSIZE and HISTFILESIZE environment variables.
