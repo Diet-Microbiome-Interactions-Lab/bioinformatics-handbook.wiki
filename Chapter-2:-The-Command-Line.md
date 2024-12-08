@@ -26,6 +26,19 @@ A file that stores the history of commands a user has executed in the Bash shell
 # Logging in to Negishi
 You should login to Negishi using SSH, which is a program that stands for Secure SHell. SSH is a program that is default on the terminal in macs. `$ ssh <USERNAME>@negishi.rcac.purdue.edu`
 
+# Editing my first file
+When I first started using the terminal, I was pretty uncomfortable not having a GUI (graphical user interface). This made me a n00b. Without your Finder or File Explorer apps, you'll need to learn how to navigate to different folders, viewing files, edit files, and execute programs. What you want to do is put your hood up and enter hacker mode, or be like Case from Neuromancer and Jack In to the net and start net-running. So how do you get started?
+First, I recommend getting yourself used to based commands like `cd`, and `ls`. Imagine cd stands for *change directory* and ls stands for **l**ist file**s**. If you can do the following 3 basic things, you can start cooking with fire.
+1. Navigating to different folders. Couple things for you to know. First, the period character (.) is representative of your current folder, or directory. If I type `cd .` it is analogous to, "change directory to current directory". Kind of silly, but it's useful in other cases. Similarly, 2 period characters (..) refers to the parent folder, or directory. For example, if my current directory (or as we say, current working directory) is /home/ddeemer/files, the "." represents /home/ddeemer/files, and ".." represents /home/ddeemer. If I type `cd ..`, I change directories to the parent folder! Another cool thing: if I type `cd ~`, that takes me home! Lastly, be mindful of when to use the initial forward slash (/) when navigating and pointing to file and directories. If I start with a forward slash, such as `cd /home/ddeemer`, it what we can an **absolute path**, because the full directory I move to is specified. On the flip side, if my current directory was `/depot/lindems/data` and I wanted to go to my scratch by typing `cd scratch/ddeemer/` (notice the missing initial /), my terminal would try to navigate me to `/depot/lindems/data/scratch/ddeemer`, which is wrong. I need to type `/scratch/ddeemer` to get to that location. On the other hand, if I had a folder in the depot called /dane/files, I could navigate their via `cd dane/files`, or even with `./dane/files` (remember, the . represents the current directory.
+2. Viewing files. The command `ls` allows you to view the files, with the first positional argument being the location you want to view. 
+3. Editing files. This is where vim comes in.
+vim is a program that allows you to edit files on the command line. To learn, [play this game that teaches you vim](https://vim-adventures.com/).
+4. Executing programs. We will go over our first executable in a bit, so hold onto this thought.
+
+## Lindemann Homework (2.1)
+First assignment: navigate to the Lindemann depot (/depot/lindems/data), your scratch (/scratch/negishi/\<USERNAME\>/), and your home directory (/home/\<USERNAME\>/). In each of these spots, create a new file called `<NAME>-flagpole.txt`. In the depot, put the name of your favorite food dish in the file.
+*Hints*: Use the command `touch <FILENAME>` to create a new file without opening a text editor.
+
 # Calling my first program on a compute cluster
 Pass
 
