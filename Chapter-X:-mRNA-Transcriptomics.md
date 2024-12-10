@@ -5,6 +5,10 @@ Introduction to mRNA sequencing
 ## Accessing Negishi
 SSH in
 
+`ssh <username>@negishi.rcac.purdue.edu`
+
+Navigate to scratch: `cd /scratch/negishi/<username>`
+
 ## Moving files to the right locations
 Pass
 
