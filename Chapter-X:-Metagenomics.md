@@ -1,3 +1,33 @@
+# So you got your sequencing data, what's next?
+Great, you received your sequencing data! If you're in the Diet-Microbiome Interactions (DMIL) lab, the location is probably here: `/depot/gcore/web/users/lindems`. This is where the [Purdue Genomics Core](https://www.purdue.edu/discoverypark/bioinformatics/resources/genomics-core.php) automatically places the data once you receive it from them. In this folder, you should see your data in a folder most likely prefixed what an *hr* and then 5 numbers, followed by your project name. For example, `hr03588_DanesProject`.  
+In this folder, you will see multiple nested child folders for each sequencing sample, along with many .html and .json files that give you metadata about the sequencing.  
+Inside a sample folder, such as `/depot/gcore/web/users/lindems/hr03588_DanesProject/077823_Sample1/`, you'll see the following folders:  
+```
+077823_Sample1/
+├── Unaligned/
+├── Unaligned_filtered/
+└── Unaligned_filtered_unpaired/
+```
+*Note: this may be different depending on the type of sequencing (Paired-End vs. Single-End)*
+* Unaligned: Contains the raw sequencing data as output directly from the sequencer.
+* Unaligned_filtered: Contains sequencing reads that have undergone initial quality filtering and adapter trimming.
+* Unaligned_filtered_unpaired: Contains reads that were originally part of a pair (in Unaligned_filtered) but one of the reads in the pair was discarded during quality filtering.
+
+Most often you'll choose the **Unaligned_filtered** samples, but use the Bindley's reference guides to make the best decision for which samples to use. It is possible that quality filtering or adapter trimming for these samples are not to your liking, which may make you want to use the Unaligned samples. It's important to note here all the fastq files in these folders stem from the same origin off the sequencer, they are just different spots in the trimming and adapting pipeline.
+
+# Quality Control
+**Key question to ask yourself**: Are my sequences good enough to move on with the analysis?  
+Before starting any analysis, it is **critical** to ensure you both understand the source of your data and that it is high enough quality to provide meaningful results. I've had several projects where people sent me data without any context and asked me to process and analyze it. There have been times where the processing/analysis was not necessary due to bad experimental design or samples, and other times where the sequencing data off the sequencer was so bad there was hardly any reason to analyze it. One thing us computational biologists cannot do, is take data that comes to us from a bad experimental design or machine malfunction and magically make it better. Yes, there are ways to take bad data, prune the worst parts, and make it "not as bad data", but sometimes it takes wisdom to know you're starting from too bad of a spot. With that, let's move on!  
+
+## Programs we will use
+* FastQC
+* Trimmomatic
+
+There are several programs to use to determine the quality of your sequencing reads, but [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) is our go-to favorite. It's simple: takes in 1 or more fastq files, and spits out an HTML report, which you're able to view in your favorite browser (GoogleChrome, Safari, whatever), and make decisions about next steps. Here are the basic parts to performing fastqc:
+* Load in the program: `ml biocontainers fastqc`
+* Call the executable: `fastqc`
+* Specify the proper parameters: ``
+
 # Assembly
 Pass
 
