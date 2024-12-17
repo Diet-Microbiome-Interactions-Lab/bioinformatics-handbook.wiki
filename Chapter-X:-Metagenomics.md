@@ -55,6 +55,22 @@ fastqc raw_data/*.fastq.gz -o fastqc_results -t 64
 ```
 *Pro tip*: The --ntasks in the SLURM script specifies threads for the job, and the -t parameter in (4) the calling of fastqc tells the program how many threads to specify. Each thread processes a fastq file, so if you had 8 fastq files to process and specify 4 threads, the program will start by simultaneous, or in parallel, processing 4 fastq files. Once each is done, each thread will move on to the next file. To use simplified math, if it takes each thread to process a fastq file in 5 minutes, if you had 8 total files and used 4 threads, in theory the job would complete in 10 minutes. If you specify 8 threads, all 8 files will be processed at once and take a total of 5 minutes to finish. If you specify any more than 8 threads while having 8 files, it won't speed up the process at all. TL/DR: use the same number of threads as you have fastq files, so in our example, change these params to --ntasks=2 and -t 2!
 
+5. The final slurm script!
+```
+#!/bin/bash
+#SBATCH -A lindems
+#SBATCH --nodes=1
+#SBATCH --ntasks=64
+#SBATCH --mem=64G
+#SBATCH --time=24:00:00
+
+ml biocontainers fastqc
+fastqc raw_data/*.fastq.gz -o fastqc_results -t 64
+```
+
+## Understanding FastQC results
+TBD
+
 # Assembly
 Pass
 
