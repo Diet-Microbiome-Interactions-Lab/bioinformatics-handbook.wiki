@@ -24,9 +24,36 @@ Before starting any analysis, it is **critical** to ensure you both understand t
 * Trimmomatic
 
 There are several programs to use to determine the quality of your sequencing reads, but [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) is our go-to favorite. It's simple: takes in 1 or more fastq files, and spits out an HTML report, which you're able to view in your favorite browser (GoogleChrome, Safari, whatever), and make decisions about next steps. Here are the basic parts to performing fastqc:
-* Load in the program: `ml biocontainers fastqc`
+* Load in the program: `ml biocontainers fastqc` *Note: I do recommend using some sort of \<VIRTUAL ENVIRONMENT\> instead*
 * Call the executable: `fastqc`
 * Specify the proper parameters: ``
+
+### Follow-along example
+1. Find the data in `/depot/lindems/data/Chapter-X-Metagenomics/raw_data/` and **copy** it into your scratch space into a folder called `/scratch/negishi/\<USERNAME\>/Chapter-X-Metagenomics/raw_data`. Navigate to this scratch directory.  
+```
+$ mkdir -p /scratch/negishi/ddeemer/Chapter-X-Metagenomics/raw_data
+$ cp /depot/lindems/data/Chapter-X-Metagenomics/raw_data/*.fastq /scratch/negishi/ddeemer/Chapter-X-Metagenomics/raw_data/
+$ cd /scratch/negishi/ddeemer/Chapter-X-Metagenomics/raw_data/
+```
+
+2. Create a base SLURM submission script
+```
+#!/bin/bash
+#SBATCH -A lindems
+#SBATCH --nodes=1
+#SBATCH --ntasks=64
+#SBATCH --mem=64G
+#SBATCH --time=24:00:00
+```
+3. Load in the biocontainers and fastqc modules in the SLURM file
+```
+ml biocontainers fastqc
+```
+4. Call the fastqc program with appropriate parameters
+```
+fastqc raw_data/*.fastq.gz -o fastqc_results -t 64
+```
+*Pro tip*: The --ntasks in the SLURM script specifies threads for the job, and the -t parameter in (4) the calling of fastqc tells the program how many threads to specify. Each thread processes a fastq file, so if you had 8 fastq files to process and specify 4 threads, the program will start by simultaneous, or in parallel, processing 4 fastq files. Once each is done, each thread will move on to the next file. To use simplified math, if it takes each thread to process a fastq file in 5 minutes, if you had 8 total files and used 4 threads, in theory the job would complete in 10 minutes. If you specify 8 threads, all 8 files will be processed at once and take a total of 5 minutes to finish. If you specify any more than 8 threads while having 8 files, it won't speed up the process at all. TL/DR: use the same number of threads as you have fastq files, so in our example, change these params to --ntasks=2 and -t 2!
 
 # Assembly
 Pass
