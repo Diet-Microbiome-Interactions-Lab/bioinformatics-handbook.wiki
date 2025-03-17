@@ -54,7 +54,29 @@ Not to make things more complicated, but module spider does not show quite all o
 Once you've loaded in biocontainers, type `ml fastqc` and then `module list`. Now, you have access to the fastqc program! Whenever you work with a new program, **it is essential to understand it**, and the best way is by reading the help menu. It is common convention that each program shows you the help menu when you add the parameter `--help`, or `-h` after calling (AKA invoking) the program (AKA executable). Check out the help info from fastq: `fastqc --help`. One more thing - press the "tab" button to auto-complete an executables name. If I type `fast` and then "tab", it should auto-complete to "fastqc". Sometimes this does not autocomplete, and often it's either because the program isn't loaded in or because 2 programs share the same pattern. If I had 2 programs, fastqc and fast_aligner and typed `fast` and then tab, nothing would happen. But if I double-press tab, the standard output will show all the possible options, fastqc and fast_aligner.
 
 # Working on Negishi
-Pass
+## Accounts
+On Negishi, the Lindemann Lab has access to two different accounts by default: standby and lindems.
+In SLURM, an account determines which computational resources a user can access and the priority of their jobs. Our lab has access to two main accounts for running jobs on the SLURM cluster:
+1. standby – A general-use account with lower priority. Jobs submitted under standby may experience up to a 4-hour wait before execution, depending on cluster load.
+2. lindems – A high-priority account that typically runs within 30 minutes, making it the preferred choice for time-sensitive computations.
+Checking Account Usage
+Since our lab has access to 64 threads, users should check current usage before submitting jobs to avoid unnecessary queue delays. You can do this using the following SLURM commands:
+`squeue -A lindems`
+This will display all jobs currently running or queued under lindems. If 64 cpus are being used, you must wait to run your job. Multiple people can use lindems at the same time though. For example, if John runs a job with 32 cpus, Mary has 32 cpus to run with the lindems account. She could use 20 cpus for a total usage of 52. Susy could then run a job with 14 cpus, for a grand usage of 64 cpus.
+
+You can also check the status of your own jobs via:
+`squeue -u $USER`
+Note: the $USER is a special variable that tells the command line (i.e., bash) who you are!
+
+## Databases
+Our lab maintains a collection of shared databases located at:
+`/depot/lindems/data/Databases`
+These databases are available for all users, so you do not need to download, move, or copy them. Instead, simply reference them directly using the full path in your scripts and workflows.
+When accessing a database, always use its absolute path. For example:
+`/path/to/your/script --db /depot/lindems/data/Databases/database_name`
+If you need a new database, place it in the /depot/lindems/data/Databases directory so it can be shared with the lab. Do not store personal copies elsewhere, as this leads to unnecessary duplication and wasted storage.
+If you have any questions about database management, reach out before making any changes please!
+
 ## Basics of an environment
 Pass
 ## Virtual Environments: Conda
