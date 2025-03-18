@@ -87,6 +87,11 @@ MAGs are imperfect model representations of real biological organisms and genome
 1. Align each MAG to a database of known organisms to assign a taxonomy and reference genome. Here, we can see how close our MAG is to a known organism, which also allows us to determine how 'complete' or 'contaminated' the MAG is.
 2. Use non-reference based metrics to determine how well the MAG resolved. For example, if we are dealing with a bacterial chromosome, perfection would be 1 single contig for the whole MAG that is circular (i.e., the start and the end can be ligated to make a complete chromosome).
 
+## Kraken Classification
+Purpose: To classify small reads/contigs against a known database of organism DNA fragments.
+How to use: `ml biocontainers` `ml kraken`
+
+
 # Gene Calling
 Pass
 
