@@ -80,6 +80,13 @@ Pass
 # Binning
 Pass
 
+# Manual Curation of Bins
+Once you have metagenomic bins, or metagenome-assemble genomes (MAGs), you want to check the quality of these before you move on. In order to check the quality, you need to understand what fundamental questions you are trying to understand before you can do anything else. Further, you must intimately know what a MAG is and the purpose of creating them in the first place.
+
+MAGs are imperfect model representations of real biological organisms and genome fragments within a biomass sample containing 1 or many organisms. There are 2 main ways we can check the quality of a MAG
+1. Align each MAG to a database of known organisms to assign a taxonomy and reference genome. Here, we can see how close our MAG is to a known organism, which also allows us to determine how 'complete' or 'contaminated' the MAG is.
+2. Use non-reference based metrics to determine how well the MAG resolved. For example, if we are dealing with a bacterial chromosome, perfection would be 1 single contig for the whole MAG that is circular (i.e., the start and the end can be ligated to make a complete chromosome).
+
 # Gene Calling
 Pass
 
