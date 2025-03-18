@@ -31,6 +31,10 @@ A file that stores the history of commands a user has executed in the Bash shell
 # Logging in to Negishi
 You should login to Negishi using SSH, which is a program that stands for Secure SHell. SSH is a program that is default on the terminal in macs. `$ ssh <USERNAME>@negishi.rcac.purdue.edu`
 
+# Loading in modules
+<img width="1275" alt="Screenshot 2025-03-18 at 1 35 34 PM" src="https://github.com/user-attachments/assets/955e4664-0b97-4cfe-b11c-3e59c1ee9c6c" />
+
+
 # Editing my first file
 When I first started using the terminal, I was pretty uncomfortable not having a GUI (graphical user interface). This made me a n00b. Without your Finder or File Explorer apps, you'll need to learn how to navigate to different folders, viewing files, edit files, and execute programs. What you want to do is put your hood up and enter hacker mode, or be like Case from Neuromancer and Jack In to the net and start net-running. So how do you get started?
 First, I recommend getting yourself used to based commands like `cd`, and `ls`. Imagine cd stands for *change directory* and ls stands for **l**ist file**s**. If you can do the following 3 basic things, you can start cooking with fire.
