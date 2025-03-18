@@ -89,7 +89,12 @@ MAGs are imperfect model representations of real biological organisms and genome
 
 ## Kraken Classification
 Purpose: To classify small reads/contigs against a known database of organism DNA fragments.
-How to use: `ml biocontainers` `ml kraken`
+How to use: 
+
+```bash
+ml biocontainers
+ml kraken2
+```
 
 
 # Gene Calling
