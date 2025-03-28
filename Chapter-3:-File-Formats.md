@@ -20,3 +20,27 @@ Here, I'm not going to explain each file format since there's ample documentatio
 
 # Less Common File Formats
 TBD
+
+# Common D-MIL File Formats
+Here is where we describe common file formats in our lab. These include files specific to our equipment, analyses, or other output. You don't necessarily need to know each of these file formats; just know the formats you are working with.
+
+## Equipment files in 3248 & 3268
+1. **Epoch Nucleotide Spectrum File (nickname)**  
+   - This is where we describe the basics of it.  
+   - [Link to an example](#)  
+2. **Gas Chromatography Results file**  
+   - This is where we describe the basics of it.  
+   - [Link to an example](#)  
+
+## 16S Sequencing
+### Mothur-Specific
+1. **.shared (nickname)**  
+   - This is where we describe the basics of it.  
+   - [Link to an example](#)  
+2. **.taxonomy**  
+   - This is where we describe the basics of it.  
+   - [Link to an example](#)  
+3. **.count**
+   - This is where we we describe the basics of it.  
+   - [Link to an example](#)  
+
