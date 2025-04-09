@@ -49,7 +49,6 @@ Different programming languages and tools have their own virtual environment man
 ## Final Thoughts
 Using virtual environments is one of the best ways to keep your bioinformatics projects organized and reproducible. Whether you're analyzing genomes, running simulations, or performing statistical tests, choosing the right environment manager ensures that your work remains efficient and portable across different systems.
 
-# Virtual Environments: Conda
 # Setting Up a Conda Environment and Installing Prodigal & DIAMOND
 
 This guide will walk you through setting up a **Conda environment** and installing **Prodigal** and **DIAMOND**, two essential tools for microbial genomics and metagenomics.
