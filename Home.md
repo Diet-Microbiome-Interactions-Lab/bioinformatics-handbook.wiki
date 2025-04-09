@@ -10,3 +10,7 @@ What's great about this Wiki is we can write tutorials and link to real code and
 For example: [example.py (Lines 3-4)](https://github.com/Diet-Microbiome-Interactions-Lab/Bioinformatics-Guidelines/blob/1d6af76101585675f434d9e2685190b07c6713ef/example.py#L3-L4) can ingest this file: [example.txt](https://github.com/Diet-Microbiome-Interactions-Lab/Bioinformatics-Guidelines/blob/main/example.txt)
 
 Nice!
+
+# Important Links
+1. [Liminal Research & Collab Website](https://www.liminalbios.com/)
+2. [Lindemann Lab Website](https://ag.purdue.edu/department/foodsci/lindemannlab/index.html)
