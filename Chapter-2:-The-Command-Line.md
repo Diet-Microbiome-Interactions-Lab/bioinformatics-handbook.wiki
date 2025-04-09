@@ -80,10 +80,3 @@ When accessing a database, always use its absolute path. For example:
 `/path/to/your/script --db /depot/lindems/data/Databases/database_name`
 If you need a new database, place it in the /depot/lindems/data/Databases directory so it can be shared with the lab. Do not store personal copies elsewhere, as this leads to unnecessary duplication and wasted storage.
 If you have any questions about database management, reach out before making any changes please!
-
-## Basics of an environment
-Pass
-## Virtual Environments: Conda
-Pass
-## Virtual Environments: PIP
-Pass
