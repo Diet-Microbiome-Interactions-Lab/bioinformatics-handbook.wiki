@@ -8,7 +8,7 @@ This guide follows best practices for analyzing **MiSeq** amplicon sequencing da
 - OTU clustering and taxonomic classification
 - Data analysis and visualization
 
-> **Note:** New to command-line bioinformatics? Check out the [Linux & Command Line Basics](../linux_basics.md) before diving in!
+> **Note:** New to command-line bioinformatics? Check out the [Linux & Command Line Basics](../Chapter-2:-The-Command-Line) before diving in!
 
 ---
 
