@@ -17,6 +17,17 @@ Here, I'm not going to explain each file format since there's ample documentatio
 5. vcf
 6. All mothur-specific file formats
 
+## fasta file
+
+There's a ton of documentation on the shape of a fasta file, which consists of a pattern of 2 repeating lines. Often, you'll want to verify that the file you are working with is indeed a fasta file. While there are many ways to do this, most of the time this does not involve manual verification.
+
+Using the bioinformatics_tools package, here's how we can verify a fasta file:
+```shell
+pip install bioinformatics_tools
+dane verify type: fasta file: myfile.fasta
+```
+A succeess or error message will tell you whether this file is indeed a fasta. If it is not, a verbose message will let you know where and/or why it is not a valid fasta file.
+
 
 # Less Common File Formats
 TBD
